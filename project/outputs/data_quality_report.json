@@ -1,0 +1,98 @@
+{
+  "csv_columns": 785,
+  "csv_matches_idx_train": false,
+  "csv_matches_idx_test": false,
+  "source_sha256": {
+    "fashion-mnist_test.csv": "85ef50a3b4a5b5feead1e7aedae5aade5a2ed5ff59ac79d6525d6282a1a2bc01",
+    "fashion-mnist_train.csv": "6e94982a04469e61eb7dc493ce1f606f8ded0a0b8bae7cb4809bf8701fd94b7f",
+    "t10k-images-idx3-ubyte": "5b4141f0afbad91edebe8549f8fcffe087ea10ca49f1dbef5c9a5cd8815ce37b",
+    "t10k-labels-idx1-ubyte": "0402a96d92fd2663957122ceb108a494c5af83dab82d92729df917d7dec38c34",
+    "train-images-idx3-ubyte": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888",
+    "train-labels-idx1-ubyte": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9"
+  },
+  "train": {
+    "count": 60000,
+    "shape": [
+      28,
+      28
+    ],
+    "dtype": "uint8",
+    "pix_min": 0,
+    "pix_max": 255,
+    "label_min": 0,
+    "label_max": 9,
+    "nulls": 0,
+    "class_counts": {
+      "T-shirt/top": 6000,
+      "Trouser": 6000,
+      "Pullover": 6000,
+      "Dress": 6000,
+      "Coat": 6000,
+      "Sandal": 6000,
+      "Shirt": 6000,
+      "Sneaker": 6000,
+      "Bag": 6000,
+      "Ankle boot": 6000
+    },
+    "blank_images": 0,
+    "mean_pixel": 0.2860405969887955,
+    "std_pixel": 0.3530242445149226
+  },
+  "test": {
+    "count": 10000,
+    "shape": [
+      28,
+      28
+    ],
+    "dtype": "uint8",
+    "pix_min": 0,
+    "pix_max": 255,
+    "label_min": 0,
+    "label_max": 9,
+    "nulls": 0,
+    "class_counts": {
+      "T-shirt/top": 1000,
+      "Trouser": 1000,
+      "Pullover": 1000,
+      "Dress": 1000,
+      "Coat": 1000,
+      "Sandal": 1000,
+      "Shirt": 1000,
+      "Sneaker": 1000,
+      "Bag": 1000,
+      "Ankle boot": 1000
+    },
+    "blank_images": 0,
+    "mean_pixel": 0.28684928071228494,
+    "std_pixel": 0.35244415324744
+  },
+  "duplicates_within_train": 0,
+  "test_leakage_exact_dupes": 0,
+  "test_leakage_rate": 0.0,
+  "train_dupes_conflicting_labels": 0,
+  "split": {
+    "train": 54000,
+    "val": 6000,
+    "test": 10000,
+    "seed": 42,
+    "val_class_counts": [
+      600,
+      600,
+      600,
+      600,
+      600,
+      600,
+      600,
+      600,
+      600,
+      600
+    ]
+  },
+  "train_vs_test_mean_diff": 0.0008086837234894044,
+  "sql_check": {
+    "test": 10000,
+    "train": 54000,
+    "val": 6000
+  },
+  "sql_hash_dupes_across_splits": 0
+}

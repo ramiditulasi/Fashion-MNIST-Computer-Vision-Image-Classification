@@ -1,0 +1,39 @@
+[
+  {
+    "model": "logreg_raw",
+    "best_C": 0.1,
+    "val_acc": 0.8653333333333333,
+    "fit_sec": 4.049138307571411,
+    "grid": {
+      "0.1": null,
+      "1.0": null
+    }
+  },
+  {
+    "model": "linsvm_raw",
+    "best_C": 0.01,
+    "val_acc": 0.8623333333333333,
+    "fit_sec": 17.3955979347229,
+    "grid": {
+      "0.01": null,
+      "0.1": null
+    }
+  },
+  {
+    "model": "hog_linsvm",
+    "best_C": 0.1,
+    "val_acc": 0.8833333333333333,
+    "fit_sec": 170.0091941356659,
+    "grid": {
+      "0.1": null,
+      "1.0": null,
+      "10.0": null
+    }
+  },
+  {
+    "model": "hog_rbf_svm_15k_subsample",
+    "best_C": 10,
+    "val_acc": 0.8945,
+    "fit_sec": 70.63774800300598
+  }
+]

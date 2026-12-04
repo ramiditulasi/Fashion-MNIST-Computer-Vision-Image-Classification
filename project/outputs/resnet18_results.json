@@ -1,0 +1,44 @@
+{
+  "metrics": {
+    "accuracy": 0.9483,
+    "balanced_accuracy": 0.9483,
+    "macro_f1": 0.9481199697347803,
+    "weighted_f1": 0.9481199697347802,
+    "top3_accuracy": 0.9966,
+    "single_image_latency_p50_ms": 3.237485885620117,
+    "single_image_latency_p95_ms": 3.445184230804443,
+    "model_bytes": 44805515,
+    "params": 11181642,
+    "best_val_acc": 0.9536666666666667,
+    "train_seconds": 2390.2501130104065,
+    "epochs_run": 4,
+    "input_size": 64
+  },
+  "log": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6474319079363787,
+      "val_acc": 0.9,
+      "sec": 598.9787199497223
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4816054253578186,
+      "val_acc": 0.9285,
+      "sec": 600.2032330036163
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4243339676856995,
+      "val_acc": 0.9471666666666667,
+      "sec": 598.4834389686584
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3700235524530764,
+      "val_acc": 0.9536666666666667,
+      "sec": 592.5730228424072
+    }
+  ],
+  "note": "Second look at the official test set; CNN champion was selected before this run."
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "count": 86,
+    "true": "Shirt",
+    "predicted": "T-shirt/top"
+  },
+  {
+    "count": 82,
+    "true": "T-shirt/top",
+    "predicted": "Shirt"
+  },
+  {
+    "count": 59,
+    "true": "Shirt",
+    "predicted": "Coat"
+  },
+  {
+    "count": 47,
+    "true": "Pullover",
+    "predicted": "Shirt"
+  },
+  {
+    "count": 47,
+    "true": "Coat",
+    "predicted": "Shirt"
+  },
+  {
+    "count": 43,
+    "true": "Dress",
+    "predicted": "Shirt"
+  },
+  {
+    "count": 40,
+    "true": "Shirt",
+    "predicted": "Pullover"
+  },
+  {
+    "count": 34,
+    "true": "Ankle boot",
+    "predicted": "Sneaker"
+  },
+  {
+    "count": 33,
+    "true": "Coat",
+    "predicted": "Pullover"
+  },
+  {
+    "count": 31,
+    "true": "Pullover",
+    "predicted": "Coat"
+  }
+]

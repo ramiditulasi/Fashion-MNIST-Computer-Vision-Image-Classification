@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.venv/
+archive/
+archive.zip
+project/outputs/hog_train.npy
+project/models/pretrained/
+project/outputs/*.log

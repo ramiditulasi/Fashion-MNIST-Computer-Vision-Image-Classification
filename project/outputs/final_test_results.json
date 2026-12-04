@@ -1,0 +1,68 @@
+{
+  "metrics": {
+    "logreg_raw": {
+      "accuracy": 0.8431,
+      "balanced_accuracy": 0.8431000000000001,
+      "macro_f1": 0.8421827520191855,
+      "weighted_f1": 0.8421827520191854,
+      "top3_accuracy": 0.981,
+      "latency_ms_per_image_batch": 0.000596475601196289,
+      "model_bytes": 32271
+    },
+    "hog_linsvm": {
+      "accuracy": 0.8803,
+      "balanced_accuracy": 0.8803000000000001,
+      "macro_f1": 0.879694679841343,
+      "weighted_f1": 0.8796946798413428,
+      "top3_accuracy": 0.9851,
+      "latency_ms_per_image_batch": 0.0026502132415771483,
+      "model_bytes": 136069
+    },
+    "cnn": {
+      "accuracy": 0.9249,
+      "balanced_accuracy": 0.9249,
+      "macro_f1": 0.9249906042065289,
+      "weighted_f1": 0.9249906042065288,
+      "top3_accuracy": 0.993,
+      "latency_ms_per_image_batch": 0.223564887046814,
+      "model_bytes": 578123,
+      "single_image_latency_p50_ms": 0.4278421401977539,
+      "single_image_latency_p95_ms": 0.46119689941406244,
+      "params": 140778,
+      "ece": 0.04448399817347523
+    }
+  },
+  "review_thresholds": [
+    {
+      "threshold": 0.5,
+      "review_rate": 0.0428,
+      "accuracy_on_accepted": 0.944003343083995
+    },
+    {
+      "threshold": 0.6,
+      "review_rate": 0.0886,
+      "accuracy_on_accepted": 0.9592933947772657
+    },
+    {
+      "threshold": 0.7,
+      "review_rate": 0.1371,
+      "accuracy_on_accepted": 0.9736933596013443
+    },
+    {
+      "threshold": 0.8,
+      "review_rate": 0.2021,
+      "accuracy_on_accepted": 0.9843338764256172
+    },
+    {
+      "threshold": 0.9,
+      "review_rate": 0.3245,
+      "accuracy_on_accepted": 0.9960029607698001
+    },
+    {
+      "threshold": 0.95,
+      "review_rate": 0.4756,
+      "accuracy_on_accepted": 0.998093058733791
+    }
+  ],
+  "test_evaluated_once": true
+}
